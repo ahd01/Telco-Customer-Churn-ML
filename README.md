@@ -132,7 +132,7 @@ Open:
 To run the container in the background:
 
 ```bash
-docker run -d --rm -p 3000:8000 --name churn-image churn-image:local
+docker run -d -p 3000:8000 --name churn-image churn-image:local
 ```
 
 View logs:
