@@ -1,0 +1,53 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python caches and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Test and type-check caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Local MLflow database
+mlflow.db
+
+# Generated processed data
+data/processed/
+data/processed_data/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+
+# Gradio local state
+.gradio/
+
+# macOS and editor files
+.DS_Store
+.vscode/
+.idea/
+
+# Keep mlruns/ tracked because the Docker image currently loads its model artifacts.
+mlruns/**/artifacts/conda.yaml
+mlruns/**/artifacts/python_env.yaml
+mlruns/**/artifacts/requirements.txt
+mlruns/**/artifacts/feature_columns.txt
+mlruns/**/artifacts/model.skops
+mlruns/**/artifacts/MLmodel
+mlruns/**/artifacts/model.ubj
+
+*.pkl
+
